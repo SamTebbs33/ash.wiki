@@ -41,6 +41,10 @@ Since ash uses type inference, variable types can be omitted (as long as an assi
     var newline = '\n'
     // bool
     var ashIsCool = true
+    // String
+    var name = "Ash"
+
+Any type (interface, enum, class, primitive) can be inferred.
 
 The type can be defined by suffixing the variable identifier with a colon and type. An assignment doesn't need to be provided when a type is defined.
 
