@@ -1,5 +1,3 @@
-This is a description of Ash's syntax. As Ash is actively under development, many aspects of this page may change and may be outdated by the time you read it.
-
 # Comments
 Single-line comments are written using double slashes (`//`)
 
