@@ -46,11 +46,13 @@ The type can be defined by suffixing the variable identifier with a colon and ty
 
     var name : String
 
+## Optional types
 Ash also uses optional types, which are types that cannot be assigned to null (this helps with code safety and eliminates loads of null checks). To do this, suffix the normal type definition with a question mark (note that primitive types cannot be optional!), you also have to provide an assignment when declaring a variable of an optional type.
 
     var name : String? = "Ash!"
     name = null // Illegal, since optional types can't be assigned to null!
 
+## Constants
 Ash also allows you to declare variables whose value can never be changed. You do this by replacing the "var" keyword with "const". Just like optional types, you have to provide an assignment when declaring a constant.
 
     // Speed of light in ms^-1
