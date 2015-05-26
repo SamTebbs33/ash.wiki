@@ -69,4 +69,9 @@ You can also specify exception(s) that the function may throw by prefixing them 
 
 In every case, a return type and throws type is optional.
 
+## Single-line functions
+Ash also provides a quick way of declaring functions with a single line, where the expression after the lamda arrow is returned.
+
+    func add(a : int, b : int) : int -> a + b
+
 You may have noticed that a colon is the universal way of specifying that x is of type y, in the form `x : y`. When declaring variables, this means that x's type is defined as y, in function declarations this means that the function's return type is y and in type declarations this means that the type x inherits from y.
