@@ -1,0 +1,57 @@
+This is a description of Ash's syntax. As Ash is actively under development, many aspects of this page may change and may be outdated by the time you read it.
+
+# Comments
+Single-line comments are written using double slashes (`//`)
+
+`// This is a comment!`
+
+Multi-line comments are written using a slash and asterisks
+
+    /*
+    * This is a multi-line comment!
+    * Yay!
+    */
+
+The asterisks on each new line are optional.
+
+# Primitives
+Ash provides a range of primitive types.
+
+| Name    | Description                             | Size (bytes) | Minimum       | Maximum                     |
+|---------|-----------------------------------------|--------------|---------------|-----------------------------|
+| int8    | Stores a signed integer value           | 1            | -128          | 127                         |
+| int16   | Stores a signed integer value           | 2            | -32768        | 32767                       |
+| int     | Stores a signed integer value           | 4            | -2147483648   | 2147483647                  |
+| int64   | Stores a signed integer value           | 8            | -2^63         | 2^63-1                      |
+| float   | Stores a signed floating point value    | 4            | +/- 1.4E^-45  | +/- 3.4028235E^38           |
+| float64 | Stores a signed floating point value    | 8            | +/- 4.9E^-324 | +/- 1.7976931348623157E^304 |
+| char    | Stores a UTF-8 character                | 2            | u0000         | uFFFF                       |
+| bool    | Stores a boolean value of true or false | 1            | 0 (false)     | 1 (true)                    |
+
+# Variable declarations
+Since ash uses type inference, variable types can be omitted (as long as an assignment is given).
+
+    // int
+    var a = 123
+    // float64
+    var pi = 3.1415
+    // float
+    var b = 1.234f
+    // char
+    var newline = '\n'
+    // bool
+    var ashIsCool = true
+
+The type can be defined by suffixing the variable identifier with a colon and type. An assignment doesn't need to be provided when a type is defined.
+
+    var name : String
+
+Ash also uses optional types, which are types that cannot be assigned to null (this helps with code safety and eliminates loads of null checks). To do this, suffix the normal type definition with a question mark (note that primitive types cannot be optional!), you also have to provide an assignment when declaring a variable of an optional type.
+
+    var name : String? = "Ash!"
+    name = null // Illegal, since optional types can't be assigned to null!
+
+Ash also allows you to declare variables whose value can never be changed. You do this by replacing the "var" keyword with "const". Just like optional types, you have to provide an assignment when declaring a constant.
+
+    // Speed of light in ms^-1
+    const c = 299792458
