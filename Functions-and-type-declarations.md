@@ -1,0 +1,70 @@
+# Type declarations
+In Ash, you can declare enums, interfaces and classes. All of which can be prefixed with several modifiers.
+
+## Classes
+Classes are defined with an identifier and a block.
+
+    public class MyClass {
+        ...
+    }
+
+You can also make the class extend other classes and implement interfaces.
+
+    public class MyClass : OtherClass, SomeInterface ... {
+        ...
+    }
+
+Note that a class can only extend on other class, but can implement from up to 255 interfaces.
+A class block can contain variable declarations and function declarations.
+
+## Enum declarations
+Enums are declared in the same way as classes, but cannot extend other enums, classes or interfaces. In addition, enums must contain at least one instance, which can then be followed by variable declarations and functions, like in a class.
+
+## Interface declarations
+Interfaces are declared in the same way as classes, but can only extend other interfaces.
+
+## Default constructors
+You may provide a default constructor to enums, interfaces and classes.
+
+    public class Person(name : String, age : int) {
+        ...
+    }
+
+The above code performs the exact same as the below code.
+
+    public class Person {
+
+        public var name : String
+        public var age : int
+
+        public Person(name : String, age : int){
+            this.name = name;
+            this.age = age;
+        }
+
+        ...
+
+    }
+
+The default constructor even declares and assigns the variables for you!
+
+# Function declarations
+Functions (a.k.a methods) are declared like the following,
+
+    func add(a : int, b : int) : int {
+        ...
+    }
+
+If the return type is omitted, the return type is inferred to be "void".
+
+    func foo(a : int, b : int) {
+        ...
+    }
+
+You can also specify exception(s) that the function may throw by prefixing them with an arrow.
+
+    func foo(a : int, b : int) => NoSuchFooException {
+        ...
+    }
+
+In every case, a return type and throws type is optional.
