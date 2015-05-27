@@ -44,18 +44,21 @@ Since ash uses type inference, variable types can be omitted (as long as an assi
 
 Any type (interface, enum, class, primitive) can be inferred.
 
-The type can be defined by suffixing the variable identifier with a colon and type. An assignment doesn't need to be provided when a type is defined.
+The type can be defined by suffixing the variable identifier with a colon and type. An assignment doesn't need to be provided when an optional type is defined.
 
-    var name : String
+    var name : String?
 
 ## Optional types
-Ash also uses optional types, which are types that cannot be assigned to null (this helps with code safety and eliminates loads of null checks). To do this, suffix the normal type definition with a question mark (note that primitive types cannot be optional!), you also have to provide an assignment when declaring a variable of an optional type.
+By default, all variable types are non-optional which means that they cannot be assigned to null (this helps with code safety and eliminates loads of null checks). To allow a variable to be assigned to null, suffix the normal type definition with a question mark (note that primitive types cannot be optional!), you also have to provide an assignment when declaring a variable of an optional type.
 
-    var name : String? = "Ash!"
-    name = null // Illegal, since optional types can't be assigned to null!
+    var name : String = "Ash!"
+    name = null // Illegal, since non-optional types can't be assigned to null!
+
+    var name2 : String? = "Java?"
+    name2 = null // Legal, since optional types can be assigned to null
 
 ## Constants
-Ash also allows you to declare variables whose value can never be changed. You do this by replacing the "var" keyword with "const". Just like optional types, you have to provide an assignment when declaring a constant.
+Ash also allows you to declare variables whose value can never be changed. You do this by replacing the "var" keyword with "const". Just like non-optional types, you have to provide an assignment when declaring a constant.
 
     // Speed of light in ms^-1
     const c = 299792458
