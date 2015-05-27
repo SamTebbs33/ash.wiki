@@ -60,5 +60,5 @@ By default, all variable types are non-optional which means that they cannot be 
 ## Constants
 Ash also allows you to declare variables whose value can never be changed. You do this by replacing the "var" keyword with "const". Just like non-optional types, you have to provide an assignment when declaring a constant.
 
-    // Speed of light in ms^-1
+    // Speed of light in a vacuum in ms^-1
     const c = 299792458
