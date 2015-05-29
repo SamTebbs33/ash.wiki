@@ -74,4 +74,9 @@ Ash also provides a quick way of declaring functions with a single line, where t
 
     func add(a : int, b : int) : int -> a + b
 
+Which is identical to
+    func add(a : int, b : int) : int {
+        return a + b
+    }
+
 You may have noticed that a colon is the universal way of specifying that x is of type y, in the form `x : y`. When declaring variables, this means that x's type is defined as y, in function declarations this means that the function's return type is y and in type declarations this means that the type x inherits from y.
