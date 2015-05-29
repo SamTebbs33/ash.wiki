@@ -75,6 +75,7 @@ Ash also provides a quick way of declaring functions with a single line, where t
     func add(a : int, b : int) : int -> a + b
 
 Which is identical to
+
     func add(a : int, b : int) : int {
         return a + b
     }
