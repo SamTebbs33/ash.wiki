@@ -29,7 +29,19 @@ Ash provides a range of primitive types.
 | bool    | Stores a boolean value of true or false | 1            | 0 (false)     | 1 (true)                    |
 
 # Tuples
-You can also declare tuples in Ash using square brackets and use a tuple expression when inferring the type [...]
+You can also declare tuples in Ash using square brackets. Initialising a tuple type is done with a tuple expression.
+
+    var person : [String, int] = ["Anthony", 16] // The tuple type is declared
+    var person2 = ["Mark", "24"] // The tuple type is inferred
+
+The expressions in the tuple expression must be compatible with the tuple's types when you don't use type inference.
+
+    var person3 : [String, int] = [47.5, true] // Illegal as the tuple expression contains the wrong types of expressions
+
+The elements within a tuple can then be retrieved using the letters "a" to "z" (for however many elements there are).
+
+    var personName = person.a // Gets the String element of the tuple
+    var personAge = person.b // Gets the int element of the tuple
 
 # Variable declarations
 Since ash uses type inference, variable types can be omitted (as long as an assignment is given).
