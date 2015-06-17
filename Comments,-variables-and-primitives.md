@@ -32,7 +32,7 @@ Ash provides a range of primitive types.
 You can also declare tuples in Ash using square brackets. Initialising a tuple type is done with a tuple expression.
 
     var person : [String, int] = ["Anthony", 16] // The tuple type is declared
-    var person2 = ["Mark", "24"] // The tuple type is inferred
+    var person2 = ["Mark", 24] // The tuple type is inferred
 
 The expressions in the tuple expression must be compatible with the tuple's types when you don't use type inference.
 
