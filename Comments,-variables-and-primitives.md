@@ -28,6 +28,9 @@ Ash provides a range of primitive types.
 | char    | Stores a UTF-8 character                | 2            | u0000         | uFFFF                       |
 | bool    | Stores a boolean value of true or false | 1            | 0 (false)     | 1 (true)                    |
 
+# Tuples
+You can also declare tuples in Ash using square brackets and use a tuple expression when inferring the type [...]
+
 # Variable declarations
 Since ash uses type inference, variable types can be omitted (as long as an assignment is given).
 
