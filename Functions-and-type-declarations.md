@@ -20,7 +20,7 @@ A class block can contain variable declarations and function declarations.
 ### Data classes
 Data classes are classes that only define states (fields), rather than states and their associated behaviour (functions).
 
-    class Person(name : String, age : int)
+    class Person(name : String, age : int) // Braces are ommitted
     
     var me = Person("Sam", 19)
     var myAge = me.age
