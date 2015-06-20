@@ -91,7 +91,7 @@ Properties are non-const fields that are bundled with a getter and/or setter. Th
 Using the property is done just like normal variables.
 
     println(greeting) // Hello Anthony
-    greeting = null
+    greeting = ""
     println(greeting) // Hello unnamed person
     greeting = "Anne"
     println(greeting) // Hello Anne
