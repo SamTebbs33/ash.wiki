@@ -89,3 +89,11 @@ Which is identical to
     }
 
 You may have noticed that a colon is the universal way of specifying that x is of type y, in the form `x : y`. When declaring variables, this means that x's type is defined as y, in function declarations this means that the function's return type is y and in type declarations this means that the type x inherits from y.
+
+## Default overriding of Object.toString()
+In each type, a default overridden version of Object.toString() is provided which returns the names and values of each public field within a type.
+
+    public class Person(name : String, age : int)
+
+    var me = Person("Sam", 19)
+    println(me) // Person [name = Sam, age = 19]
