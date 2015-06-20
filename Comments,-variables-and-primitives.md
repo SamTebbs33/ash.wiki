@@ -66,7 +66,7 @@ The type can be defined by suffixing the variable identifier with a colon and ty
     var name : String?
 
 ## Optional types
-By default, all variable types are non-optional which means that they cannot be assigned to null (this helps with code safety and eliminates loads of null checks). To allow a variable to be assigned to null, suffix the normal type definition with a question mark (note that primitive types cannot be optional!), you also have to provide an assignment when declaring a variable of an optional type.
+By default, all variable types are non-optional which means that they cannot be assigned to null (this helps with code safety and eliminates loads of null checks). To allow a variable to be assigned to null, suffix the normal type definition with a question mark (note that primitive types cannot be optional!), you also have to provide an assignment when declaring a variable of a non-optional type.
 
     var name : String = "Ash!"
     name = null // Illegal, since non-optional types can't be assigned to null!
@@ -85,8 +85,10 @@ Properties are non-const fields that are bundled with a getter and/or setter. Th
 
     public var greeting = "Anthony" -> {
         get -> "Hello " + self
-        set -> (new != null) ? new : " unnamed person" // "greeting" can now never be null
+        set -> !new.equals("") ? new : " unnamed person" // "greeting" can now never be ""
     }
+
+Using the property is done just like normal variables.
 
     println(greeting) // Hello Anthony
     greeting = null
@@ -94,4 +96,4 @@ Properties are non-const fields that are bundled with a getter and/or setter. Th
     greeting = "Anne"
     println(greeting) // Hello Anne
 
-In the setter block, the property is assigned to whatever is returned. In the getter block, whatever is returned is returned to whatever accessed the property. The "self" keyword refers directly to the property's value and bypasses the getter and setter (to avoid infinite recursion). The getter and setter blocks use the same syntax as function blocks, which means they can either use single-line expressions (as above) or blocks enclosed by braces.
+In the setter block, the property is assigned to whatever is returned. In the getter block, whatever is returned is returned to whatever accessed the property. The "self" keyword refers directly to the property's value and bypasses the getter and setter (to avoid infinite recursion), and the "new" variable refers to the new value in the setter block. The getter and setter blocks use the same syntax as function blocks, which means they can either use single-line expressions (as above) or blocks enclosed by braces.
