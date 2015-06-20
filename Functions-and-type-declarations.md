@@ -17,6 +17,14 @@ You can also make the class extend other classes and implement interfaces.
 Note that a class can only extend on other class, but can implement from up to 255 interfaces.
 A class block can contain variable declarations and function declarations.
 
+### Data classes
+Data classes are classes that only define states (fields), rather than states and their associated behaviour (functions).
+
+    class Person(name : String, age : int)
+    
+    var me = Person("Sam", 19)
+    var myAge = me.age
+
 ## Enum declarations
 Enums are declared in the same way as classes, but cannot extend other enums, classes or interfaces. In addition, enums must contain at least one instance, which can then be followed by variable declarations and functions, like in a class.
 
