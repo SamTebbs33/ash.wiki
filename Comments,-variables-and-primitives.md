@@ -79,3 +79,13 @@ Ash also allows you to declare variables whose value can never be changed. You d
 
     // Speed of light in a vacuum in ms^-1
     const c = 299792458
+
+## Properties
+Properties are non-const fields that are bundled with a getter and/or setter. This emulates common behaviour where a private variable is declared along with a getter and setter method.
+
+    public var greeting : String -> {
+        get -> "Hello, " + self
+        set -> (new != null) ? new : " unnamed person" // "greeting" can now never be null
+    }
+
+In the setter block, the property is assigned to whatever is returned. In the getter block, whatever is returned is returned to whatever accessed the property. The "self" keyword refers directly to the property's value and bypasses the getter and setter (to avoid infinite recursion). The getter and setter blocks use the same syntax as function blocks, which means they can either use single-line expressions (as above) or blocks enclosed by braces.
