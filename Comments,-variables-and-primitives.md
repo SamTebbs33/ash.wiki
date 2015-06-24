@@ -43,6 +43,12 @@ The elements within a tuple can then be retrieved using the letters "a" to "z" (
     var personName = person.a // Gets the String element of the tuple
     var personAge = person.b // Gets the int element of the tuple
 
+Tuples can also be named, which means that any tuple expression/s used then have to include the name of the tuple types.
+
+    var person = [name : "Sam", age : 19] // Inferred as [name : String, age : 19]
+    var personName = person.name
+    var personAge = person.age
+
 # Variable declarations
 Since ash uses type inference, variable types can be omitted (as long as an assignment is given).
 
