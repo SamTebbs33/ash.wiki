@@ -88,6 +88,10 @@ Which is identical to
         return a + b
     }
 
+You can also use type inference to infer the function's return type.
+
+    func add(a : int, b : int) -> a + b
+
 You may have noticed that a colon is the universal way of specifying that x is of type y, in the form `x : y`. When declaring variables, this means that x's type is defined as y, in function declarations this means that the function's return type is y and in type declarations this means that the type x inherits from y.
 
 ## Default overriding of Object.toString()
