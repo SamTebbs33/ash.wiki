@@ -94,6 +94,36 @@ You can also use type inference to infer the function's return type.
 
 You may have noticed that a colon is the universal way of specifying that x is of type y, in the form `x : y`. When declaring variables, this means that x's type is defined as y, in function declarations this means that the function's return type is y and in type declarations this means that the type x inherits from y.
 
+## Mutator functions
+Mutator functions are functions that implicitly return the object from which they were called. They are declared using the "mut" keyword and a return type is omitted.
+
+    mut foo() {
+      ...
+    } 
+
+An example use area would be in chaining method calls:
+
+    class ListHolder {
+       var list = LinkedList<String>()
+       mut add(val : String) { // The return type is assumed to be ListHolder
+         list.add(val)
+       } // This object is implicitly returned at the end of the function
+    }
+
+    class Test {
+       var holder = ListHolder()
+       func test() {
+          holder.add("Hello ").add("there") // The mutator function returns the object so function calls can be chained
+       }
+    }
+
+The above "add()" function would be equivalent to the following code:
+
+    func add(val : String) : ListHolder {
+        list.add(val)
+        return this
+    }
+
 ## Default overriding of Object.toString()
 In each type, a default overridden version of Object.toString() is provided which returns the names and values of each public field within a type.
 
