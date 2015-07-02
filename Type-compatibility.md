@@ -1,4 +1,4 @@
-These are the rules that govern compatibility between types, and therefore govern the rules of assignments from one type to another.
+These are the rules that govern compatibility between types and expressions, and therefore govern the rules of assignments from one type to another.
 
 Consider the declaration and assignment <code>var obj : Type = expr</code>
 
