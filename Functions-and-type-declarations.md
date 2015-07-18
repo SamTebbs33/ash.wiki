@@ -117,7 +117,7 @@ An example use area would be in chaining method calls:
        }
     }
 
-The above "add()" function would be equivalent to the following code:
+The above `add()` function would be equivalent to the following code:
 
     func add(val : String) : ListHolder {
         list.add(val)
