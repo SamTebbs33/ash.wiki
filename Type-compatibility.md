@@ -2,7 +2,7 @@ These are the rules that govern compatibility between types and expressions, and
 
 Consider the declaration and assignment <code>var obj : Type = expr</code>
 
-<code>obj</code> can be assigned to <expr> if one of the following is true:
+<code>obj</code> can be assigned to `expr` if one of the following is true:
 
 * The types of <code>obj</code> and <code>expr</code> are exactly the same.
 * The number of array dimensions of both types are exactly the same, and all of the below are true
