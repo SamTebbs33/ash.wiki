@@ -1,6 +1,6 @@
 # Welcome to the Ash Wiki!
 
-If you'd like to contribute, please check out the [Contributing](https://github.com/ash-lang/ash/CONTRIBUTING.md) page!
+If you'd like to contribute, please check out the [Contributing](https://github.com/ash-lang/ash/blob/master/CONTRIBUTING.md) page!
 
 To see our current build status, visit the [Travis](https://travis-ci.org/ash-lang/ash) build page.
 
