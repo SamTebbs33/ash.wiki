@@ -41,7 +41,7 @@ The `null` keyword can be used as an expression, and infers the `Object?` type.
 Variables and function calls can also be used as expressions.
 
 # "this" and "self"
-The `this` keyword refers to the current type and can only be used in a static context within type declarations.
+The `this` keyword refers to the current type and can only be used in a non-static context within type declarations.
 The `self` keyword refers to the current property and can only be used within a property's get or set block. It bypasses the variable's set and get block to prevent potential infinite recursion.
 
 # Unary operator expressions
